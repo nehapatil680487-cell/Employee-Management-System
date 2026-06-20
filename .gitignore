@@ -1,0 +1,20 @@
+# Backend
+Employe_Mgt_Backend/target/
+
+# Frontend
+employee_mgt_frontend/node_modules/
+employee_mgt_frontend/build/
+
+# Eclipse / STS
+**/.classpath
+**/.project
+**/.settings/
+**/.sts4-cache/
+
+# IDEs
+.vscode/
+.idea/
+*.iml
+
+# Logs
+*.log
